@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Mac
+.DS_Store
+
+# Face photos (privacy!)
+known_faces/*.png
+known_faces/*.jpg
+unknown_faces/*.png
+
+# Attendance data (privacy!)
+attendance/*.csv
+
+# Keep folder structure
+!known_faces/.gitkeep
+!unknown_faces/.gitkeep
+!attendance/.gitkeep
+
+# VS Code
+.vscode/
+tempCodeRunnerFile.py
