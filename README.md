@@ -25,7 +25,6 @@ accuracy and unknown face alert system.
 | OpenCV 4.8 | Face detection + webcam |
 | DeepFace | Face recognition |
 | Facenet512 | Recognition model (98% accuracy) |
-| Flask | Web dashboard |
 | CSV | Attendance logging |
 
 ## ⚙️ Installation
@@ -97,17 +96,7 @@ AttendanceSys/
 | THRESHOLD | 0.4 | Recognition confidence |
 | MODEL | Facenet512 | 98% accuracy |
 
-## 🔮 Roadmap
-- [x] Real-time face detection
-- [x] Face recognition
-- [x] CSV logging
-- [x] Unknown face alerts
-- [ ] Web dashboard UI
-- [ ] Email reports
-- [ ] Multiple camera support
-- [ ] Mobile app
+
 
 ## 👨‍💻 Author
 Ayush Gupta
-[LinkedIn](https://linkedin.com/in/yourprofile) |
-[GitHub](https://github.com/yourusername)
